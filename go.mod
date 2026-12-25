@@ -3,7 +3,7 @@ module github.com/adrianliechti/prism
 go 1.26.0
 
 require (
-	github.com/adrianliechti/go-shell v0.1.10
+	github.com/adrianliechti/go-shell v0.1.13-0.20261225114306-633994d4832e
 	github.com/modelcontextprotocol/go-sdk v1.8.0
 	golang.org/x/net v0.59.0
 	golang.org/x/oauth2 v0.37.0
